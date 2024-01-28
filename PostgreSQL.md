@@ -1,8 +1,10 @@
+### Installation
+
 **Alert**: 
 _Always check the official and latest installation requirements here: https://www.postgresql.org/_
 _Ensure you have Homebrew installed: https://brew.sh/_
 
-### MacOS
+**MacOS**
 
 Update Homebrew
 `brew update`
