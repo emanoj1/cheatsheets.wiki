@@ -163,3 +163,9 @@ To check the new column entry, execute `\d HOUR_ASSIGNMENTS`.\
 `DROP TABLE HOUR_ASSIGNMENTS`
 
 ***
+
+**View options**
+
+To see the list of tables in a database: `\dt`\
+To see a table in a database: `\d table_name`\
+To see all the tables in the system: `\l`
