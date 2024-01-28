@@ -48,3 +48,22 @@ In the Terminal (not postgreSQL prompt), execute:
 
 See a list of psql commands: `psql --help`\
 To quit PostgreSQL, type: `exit`, or `quit` or `\q`
+
+
+***
+
+### Database creation
+
+Assuming you've [PostgreSQL installation](https://github.com/emanoj1/cheatsheets/wiki/PostgreSQL-Installation) completed, in the PostgreSQL prompt, execute:\
+`psql`
+
+Create a database\
+`CREATE DATABASE your_db_name;`
+
+Check if the database is created:\
+`\l`
+
+You should see your new database name on top of the list on the output.\
+
+Connect to a specific database:\
+`c your_db_name`
