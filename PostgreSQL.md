@@ -67,7 +67,7 @@ Check if the database is created:\
 You should see your new database name on top of the list on the output.\
 
 Connect to a specific database:\
-`c coder_first_db`
+`\c coder_first_db`
 
 ***
 
